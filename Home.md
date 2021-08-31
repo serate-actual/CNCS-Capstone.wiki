@@ -1,2 +1,4 @@
 # whoami 
-* [LinkedIn](https://www.linkedin.com/in/sudormrf)
+* [LinkedIn](https://www.linkedin.com/in/sudormrf)]
+# Project Design
+* [[Project Ideas]]
