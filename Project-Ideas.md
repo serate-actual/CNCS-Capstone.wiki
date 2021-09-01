@@ -1,5 +1,5 @@
 # Design an open source physical penetration testing kit
-* I will create an open source physical penetration testing kit which other cybersecurity professionals and students can reference and use.  
+* I will create an open source physical penetration testing kit which other cybersecurity professionals and students can reference and use. This kit will include a software plug & play attack vector, like a custom Rubber Ducky with open source software. All parts of the kit I will do my best to include directions to assemble and program (if needed). 
 ## Why
 * I always wanted to do physical penetration testing, and I feel like I have not been able to get into this aspect much at Champlain.
 ## What
@@ -8,7 +8,7 @@
 * On a hardware/software level, I could create a device similar in function to a [Pwnie Express](https://www.pcmag.com/reviews/pwnie-express-pwn-pro) device, integrating a Raspi Zero or other low-cost microcomputers into a shell of a piece of used electronics that would be out of the way. 
 * On a purely hardware level, I could create a kit list of tools,  that would be useful for a physical penetration tester to bypass physical security measures (lockpicks, shove knife, under door tool, etc).
 # Create a guide for Rocky Linux 
-* I will create an in-depth guide of Rocky Linux to compensate for the lack of documentation on Rocky Linux currently available. 
+* I will create an in-depth guide of Rocky Linux to compensate for the lack of documentation on Rocky Linux currently available. This project will benefit Champlain College students and also  
 ## Why
 * I've always enjoyed working in Linux, from my personal projects to my schoolwork. I think that this will provide me a way to deep dive into a new-to-me distro of Linux. 
 ## What
