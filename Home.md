@@ -2,3 +2,4 @@
 * [LinkedIn](https://www.linkedin.com/in/sudormrf)
 # Project Design
 * [[Project Ideas]]
+* [[Potential Reference List]]
