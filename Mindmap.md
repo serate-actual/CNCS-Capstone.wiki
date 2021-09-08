@@ -21,12 +21,12 @@ Used to turn ADA compliant door levers. Research ADA requirements for doors to d
 
 These all need to be cut out of some vaguely flexible steel material. Instructions will include stencils (vector images/jpeg) to be printed / cut out of the materials.
 
-      * Covert variant
+       * Covert variant
 See: https://www.sparrowslockpicks.com/product_p/hp.htm
 
 Used to open internal doors - often a bit smaller & harder to use - good for covert usage
 
-      * Flexible variant
+       * Flexible variant
 See: https://www.sparrowslockpicks.com/product_p/hpflx.htm
 
 I need to find a thinner steel/plastic material
