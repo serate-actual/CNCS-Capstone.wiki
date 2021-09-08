@@ -4,16 +4,20 @@
 * Custom Hardware
   * Custom Pick set
   * “Bypass picks”
-     Specific picks to unlock Masterlocks #1-4 via a
+
+Specific picks to unlock Masterlocks #1-4 via a
   * Standard Lock picks
-     Discuss different handle types / making your own from windshield wipers
+
+Discuss different handle types / making your own from windshield wipers
   * Bypass tools
     * Under door tool
-      See: https://www.sparrowslockpicks.com/product_p/underdoor.htm
-      Usage: https://www.youtube.com/watch?v=_CcCOpNc_ZU
-      Used to turn ADA compliant door levers. Research ADA requirements for doors to determine how big to make this tool
+
+See: https://www.sparrowslockpicks.com/product_p/underdoor.htm
+Usage: https://www.youtube.com/watch?v=_CcCOpNc_ZU
+Used to turn ADA compliant door levers. Research ADA requirements for doors to determine how big to make this tool
     * Shove knife
-  These all need to be cut out of some vaguely flexible steel material. Instructions will include stencils (vector images/jpeg) to be printed / cut out of the materials.
+
+These all need to be cut out of some vaguely flexible steel material. Instructions will include stencils (vector images/jpeg) to be printed / cut out of the materials.
 –	Covert variant
  	See: https://www.sparrowslockpicks.com/product_p/hp.htm
  	Used to open internal doors - often a bit smaller & harder to use - good for covert usage
