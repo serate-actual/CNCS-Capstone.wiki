@@ -90,13 +90,23 @@ In-depth on multiple RFID types: https://www.blackhillsinfosec.com/rfid-proximit
 
 NFC easy project: getgenea.com/blog/how-to-clone-an-rfid-key-card-for-less-than-eleven-dollars/ 
 
-See: [https://medium.com/@lp1/the-diy-portable-nfc-cloner-1ebdecfe5f66](https://medium.com/@lp1/the-diy-portable-nfc-cloner-1ebdecfe5f66) Needs a raspi
- 	Interacting with NFC: https://github.com/nfc-tools/libnfc Also: http://www.nfc-tools.org/
- 	Super-ultra-high-speed-sneaky idea: make it use haptic feedback (see: vibration) instead of a screen 1 buzz = RFID read 2 buzz = RFID written . . . ETC
+See: [https://medium.com/@lp1/the-diy-portable-nfc-cloner-1ebdecfe5f66](https://medium.com/@lp1/the-diy-portable-nfc-cloner-1ebdecfe5f66)
+
+Needs a raspi
+
+Interacting with NFC: https://github.com/nfc-tools/libnfc Also: http://www.nfc-tools.org/
+
+Super-ultra-high-speed-sneaky idea: make it use haptic feedback (see: vibration) instead of a screen
+
+1 buzz = RFID read 
+
+2 buzz = RFID written 
+. . . 
+ETC
 ### Research commonly used tools/tactics
- 	https://warroom.rsmus.com/category/physical/
+https://warroom.rsmus.com/category/physical/
 #### Doors
- 	Basic Tactics: https://warroom.rsmus.com/physical-penetration-testing-basics-primer/
+Basic Tactics: https://warroom.rsmus.com/physical-penetration-testing-basics-primer/
 #### Handles
 ##### Lock
 Can be picked or bypassed. Certain locks (kaba simplex) can be disabled with a large magnet. Electronic locks are a bit more complicated. Might want to pick one up to play with.
