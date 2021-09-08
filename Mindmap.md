@@ -1,16 +1,14 @@
 # Mindmap
 ![Mindmap](https://github.com/SirSertile/CNCS-Capstone/blob/7fc4f3680c4b1b8309db8412d0b34f43cb198a54/img/mindmap.png)
 # Notes on Map
-* Custom Hardware
-  * Custom Pick set
-  * “Bypass picks”
-
+## Custom Hardware
+### Custom Pick set
+#### “Bypass picks”
 Specific picks to unlock Masterlocks #1-4 via a built-in vulnerability
-  * Standard Lock picks
-
+#### Standard Lock picks
 Discuss different handle types / making your own from windshield wipers
-  * Bypass tools
-    * Under door tool
+### Bypass tools
+#### Under door tool
 
 See: https://www.sparrowslockpicks.com/product_p/underdoor.htm
 
