@@ -15,24 +15,24 @@ See: https://www.sparrowslockpicks.com/product_p/underdoor.htm
 Usage: https://www.youtube.com/watch?v=_CcCOpNc_ZU
 
 Used to turn ADA compliant door levers. Research ADA requirements for doors to determine how big to make this tool
-    * Shove knife
+#### Shove knife
 
 These all need to be cut out of some vaguely flexible steel material. Instructions will include stencils (vector images/jpeg) to be printed / cut out of the materials.
 
-       * Covert variant
+##### Covert variant
 See: https://www.sparrowslockpicks.com/product_p/hp.htm
 
 Used to open internal doors - often a bit smaller & harder to use - good for covert usage
 
-       * Flexible variant
+##### Flexible variant
 See: https://www.sparrowslockpicks.com/product_p/hpflx.htm
 
 I need to find a thinner steel/plastic material
-      * Bigger variant
+##### Bigger variant
 See: https://www.thefirestore.com/store/product.aspx/productId/1087/EMI-Quick-Pik-6-Shove-Knife/
 
 Kept in a bag or other larger carry case
-    * Crash Bar Bypass
+#### Crash Bar Bypass
 
 See: https://www.reddit.com/r/physec/comments/9u48ws/made_a_collapsible_crashbar_bypass_tool_next_one/ 
 
@@ -40,17 +40,23 @@ Also See: https://www.reddit.com/r/physec/comments/9t44px/is_there_something_lik
 
 Used to thread through the center of crash bar doors and actuate the bar on the other side.
 
-•	Shims
- 	Padlock shims or shims for other lock types
-•	Custom Hardware - Custom Software
-–	PwnieExpress - DIY version
- 	Raspi-based
- 	VyOS to plug into the network and forward packets to a central control device AircrackNG: https://www.aircrack-ng.org/doku.php
- 	Use AircrackNG to enter a wireless network MITM - See: https://geekflare.com/mitm-attack-tools/
-•	Put it into another “smart device”
- 	Dangerous smart lightbulb???
-–	RFID cloner
- 	In-depth on multiple RFID types: https://www.blackhillsinfosec.com/rfid-proximity-cloning-attacks/ NFC easy project: getgenea.com/blog/how-to-clone-an-rfid-key-card-for-less-than-eleven-dollars/ See: [https://medium.com/@lp1/the-diy-portable-nfc-cloner-1ebdecfe5f66](https://medium.com/@lp1/the-diy-portable-nfc-cloner-1ebdecfe5f66) Needs a raspi
+#### Shims
+Padlock shims or shims for other lock types
+## Custom Hardware - Custom Software
+### PwnieExpress - DIY version
+Raspi-based
+
+VyOS to plug into the network and forward packets to a central control device AircrackNG: https://www.aircrack-ng.org/doku.php
+
+Use AircrackNG to enter a wireless network MITM - See: https://geekflare.com/mitm-attack-tools/
+#### Put it into another “smart device”
+Dangerous smart lightbulb???
+### RFID cloner
+In-depth on multiple RFID types: https://www.blackhillsinfosec.com/rfid-proximity-cloning-attacks/ 
+
+NFC easy project: getgenea.com/blog/how-to-clone-an-rfid-key-card-for-less-than-eleven-dollars/ 
+
+See: [https://medium.com/@lp1/the-diy-portable-nfc-cloner-1ebdecfe5f66](https://medium.com/@lp1/the-diy-portable-nfc-cloner-1ebdecfe5f66) Needs a raspi
  	Interacting with NFC: https://github.com/nfc-tools/libnfc Also: http://www.nfc-tools.org/
  	Super-ultra-high-speed-sneaky idea: make it use haptic feedback (see: vibration) instead of a screen 1 buzz = RFID read 2 buzz = RFID written . . . ETC
 •	Stock Hardware - Custom Software
