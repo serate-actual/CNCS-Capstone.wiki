@@ -3,3 +3,4 @@
 # Project Design
 * [[Project Ideas]]
 * [[Potential Reference List]]
+* [[Mindmap]]
