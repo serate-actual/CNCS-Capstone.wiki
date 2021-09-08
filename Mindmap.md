@@ -5,7 +5,7 @@
   * Custom Pick set
   * “Bypass picks”
 
-Specific picks to unlock Masterlocks #1-4 via a
+Specific picks to unlock Masterlocks #1-4 via a built-in vulnerability
   * Standard Lock picks
 
 Discuss different handle types / making your own from windshield wipers
@@ -13,23 +13,35 @@ Discuss different handle types / making your own from windshield wipers
     * Under door tool
 
 See: https://www.sparrowslockpicks.com/product_p/underdoor.htm
+
 Usage: https://www.youtube.com/watch?v=_CcCOpNc_ZU
+
 Used to turn ADA compliant door levers. Research ADA requirements for doors to determine how big to make this tool
     * Shove knife
 
 These all need to be cut out of some vaguely flexible steel material. Instructions will include stencils (vector images/jpeg) to be printed / cut out of the materials.
-–	Covert variant
- 	See: https://www.sparrowslockpicks.com/product_p/hp.htm
- 	Used to open internal doors - often a bit smaller & harder to use - good for covert usage
-–	Flexible variant
- 	See: https://www.sparrowslockpicks.com/product_p/hpflx.htm
- 	I need to find a thinner steel/plastic material
-–	Bigger variant
- 	See: https://www.thefirestore.com/store/product.aspx/productId/1087/EMI-Quick-Pik-6-Shove-Knife/
- 	Kept in a bag or other larger carry case
-•	Crash Bar Bypass
- 	See: https://www.reddit.com/r/physec/comments/9u48ws/made_a_collapsible_crashbar_bypass_tool_next_one/ Also See: https://www.reddit.com/r/physec/comments/9t44px/is_there_something_like_an_under_door_tool_but/e8uv4mp?utm_source=share&utm_medium=web2x&context=3/
- 	Used to thread through the center of
+
+      * Covert variant
+See: https://www.sparrowslockpicks.com/product_p/hp.htm
+
+Used to open internal doors - often a bit smaller & harder to use - good for covert usage
+
+      * Flexible variant
+See: https://www.sparrowslockpicks.com/product_p/hpflx.htm
+
+I need to find a thinner steel/plastic material
+      * Bigger variant
+See: https://www.thefirestore.com/store/product.aspx/productId/1087/EMI-Quick-Pik-6-Shove-Knife/
+
+Kept in a bag or other larger carry case
+    * Crash Bar Bypass
+
+See: https://www.reddit.com/r/physec/comments/9u48ws/made_a_collapsible_crashbar_bypass_tool_next_one/ 
+
+Also See: https://www.reddit.com/r/physec/comments/9t44px/is_there_something_like_an_under_door_tool_but/e8uv4mp?utm_source=share&utm_medium=web2x&context=3/
+
+Used to thread through the center of crash bar doors and actuate the bar on the other side.
+
 •	Shims
  	Padlock shims or shims for other lock types
 •	Custom Hardware - Custom Software
