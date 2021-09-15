@@ -1,4 +1,6 @@
 # Objectives
+## Targets
+* Build a "test door" (knob and "frame")
 ## Custom Hardware
 * Shove knives
   - Do material research on mcmaster-carr
