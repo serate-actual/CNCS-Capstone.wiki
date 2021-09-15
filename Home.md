@@ -4,3 +4,5 @@
 * [[Project Ideas]]
 * [[Potential Reference List]]
 * [[Mindmap]]
+# Milestones
+* [[Milestone 1]]
