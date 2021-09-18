@@ -7,8 +7,8 @@ This door is designed to allow me to test my bypassing techniques with shims and
   - 8" cut
   - 10.75" cut 
 * 2x4
- - 2x 8" cuts
- - 10.75" cut
+  - 2x 8" cuts
+  - 10.75" cut
 * 3" door hinge
 * 8x 2.5" wood screws
 # 3D Design
