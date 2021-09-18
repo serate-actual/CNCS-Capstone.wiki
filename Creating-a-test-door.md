@@ -3,6 +3,15 @@ In cybersecurity penetration testing, we use VMs to avoid damaging our physical 
 
 This door is designed to allow me to test my bypassing techniques with shims and shove knives. 
 # Parts List
+* 2x8 
+  - 8" cut
+  - 10.75" cut 
+* 2x4
+ - 2x 8" cuts
+ - 10.75" cut
+* 3" door hinge
+* 8x 2.5" wood screws
 # 3D Design
-* [3D Mockup](https://github.com/SirSertile/CNCS-Capstone/tree/main/3D%20Files/Door%20Mockup)
 ![](https://github.com/SirSertile/CNCS-Capstone/raw/main/img/DoorMockup/3dmockup.png)
+* [3D Mockup](https://github.com/SirSertile/CNCS-Capstone/tree/main/3D%20Files/Door%20Mockup)
+# Assembly 
