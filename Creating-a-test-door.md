@@ -30,6 +30,7 @@ Get the pieces cut to size, or cut them with a mitre saw. I didn't have any powe
 Measure out the hinge to the middle of the door and use a chisel to carve out a place to mount it. 
 <details>
 <summary>Images ( click to expand )</summary>
+
 ![Marked](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/DoorMockup/3.jpg?raw=true)
 
 ![Chiseled out](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/DoorMockup/4.jpg?raw=true)
@@ -40,6 +41,7 @@ Measure out the hinge to the middle of the door and use a chisel to carve out a 
 Do the same for the appropriate upright 
 <details>
 <summary>Images ( click to expand )</summary>
+
 ![Chiseled out](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/DoorMockup/6.jpg?raw=true)
 
 ![Hinge mounted](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/DoorMockup/7.jpg?raw=true)
@@ -50,13 +52,15 @@ Do the same for the appropriate upright
 Drill pilot holes for your 2.5" wood screws and install the upright. I placed the upright on in the middle of the platform, but I could very easily place it on the edge for usage with bypassing tools, like an Under Door Tool 
 <details>
 <summary>Images ( click to expand )</summary>
+
 ![Clamped & Installing screws](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/DoorMockup/9.jpg?raw=true)
 
 </details>
 
-* Add the other upright and the lintel 
+Add the other upright and the lintel 
 <details>
 <summary>Images ( click to expand )</summary>
+
 ![Dry fit and pilot holes](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/DoorMockup/10.jpg?raw=true)
 At this point, the lintel is loosely mounted on top of both of the uprights, which have been installed with screws already
 
