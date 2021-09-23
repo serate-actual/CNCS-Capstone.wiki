@@ -4,14 +4,28 @@ In cybersecurity penetration testing, we use VMs to avoid damaging our physical 
 This door is designed to allow me to test my bypassing techniques with shims and shove knives. 
 # Parts List
 * 2x8 
-  - 8" cut
-  - 10.75" cut 
+  - 8" cut (door)
+  - 10.75" cut (baseplate)
 * 2x4
-  - 2x 8" cuts
-  - 10.75" cut
+  - 2x 8" cuts (uprights)
+  - 10.75" cut (lintel)
 * 3" door hinge
 * 8x 2.5" wood screws
+* Door handle
 # 3D Design
 ![](https://github.com/SirSertile/CNCS-Capstone/raw/main/img/DoorMockup/3dmockup.png)
 * [3D Mockup](https://github.com/SirSertile/CNCS-Capstone/tree/main/3D%20Files/Door%20Mockup)
-# Assembly 
+# Assembly of the doorframe 
+* Get the pieces cut to size, or cut them with a mitre saw. I didn't have any power tools, so I had the hardware store cut them for me 
+* Measure out the hinge to the middle of the door and use a chisel to carve out a place to mount it. 
+* Do the same for the door
+* Drill pilot holes for your 2.5" wood screws and install the upright
+* I placed the upright on in the middle of the platform, but I could very easily place it on the edge for usage with bypassing tools 
+* Add the other upright and the lintel 
+## Further modifications
+* I could add a door jamb on one side to test the flexible shims
+# Installation of a doorknob
+* Follow the hole pattern as per your doorknob
+* Use a chisel to cut out the area for the latch
+* Install doorknob
+* Install strikeplate
