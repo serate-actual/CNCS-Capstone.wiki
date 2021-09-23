@@ -21,6 +21,7 @@ This door is designed to allow me to test my bypassing techniques with shims and
 
 
 <details>
+<summary>Images</summary>
 ![Parts cut & dry fitted](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/DoorMockup/1.jpg?raw=true)
 
 ![Parts laid out & labeled](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/DoorMockup/2.jpg?raw=true)
