@@ -17,11 +17,19 @@ This door is designed to allow me to test my bypassing techniques with shims and
 * [3D Mockup](https://github.com/SirSertile/CNCS-Capstone/tree/main/3D%20Files/Door%20Mockup)
 # Assembly of the doorframe 
 * Get the pieces cut to size, or cut them with a mitre saw. I didn't have any power tools, so I had the hardware store cut them for me 
+
 ![Parts cut & dry fitted](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/DoorMockup/1.jpg?raw=true)
 
 ![Parts laid out & labeled](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/DoorMockup/2.jpg?raw=true)
 
 * Measure out the hinge to the middle of the door and use a chisel to carve out a place to mount it. 
+
+![Marked](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/DoorMockup/3.jpg?raw=true)
+
+![Chiseled out](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/DoorMockup/4.jpg?raw=true)
+
+![Hinge mounted](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/DoorMockup/5.jpg?raw=true)
+
 * Do the same for the door
 * Drill pilot holes for your 2.5" wood screws and install the upright
 * I placed the upright on in the middle of the platform, but I could very easily place it on the edge for usage with bypassing tools 
