@@ -69,8 +69,11 @@ I started by screwing in opposite corners of the lintel so that it is fixed, whe
 
 ![Completed door](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/DoorMockup/11.jpg?raw=true)
 </details>
+
 ## Further modifications
+
 * I could add a door jamb on one side to test the flexible shims
+
 # Installation of a doorknob
 * Follow the hole pattern as per your doorknob
 * Use a chisel to cut out the area for the latch
