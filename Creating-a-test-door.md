@@ -47,6 +47,7 @@ Do the same for the appropriate upright
 ![Hinge mounted](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/DoorMockup/7.jpg?raw=true)
 
 ![Hinge unmounted to install the upright](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/DoorMockup/8.jpg?raw=true)
+I chose to remove the hinge to ease installation of the baseplate and other parts
 </details>
 
 Drill pilot holes for your 2.5" wood screws and install the upright. I placed the upright on in the middle of the platform, but I could very easily place it on the edge for usage with bypassing tools, like an Under Door Tool 
@@ -54,6 +55,7 @@ Drill pilot holes for your 2.5" wood screws and install the upright. I placed th
 <summary>Images ( click to expand )</summary>
 
 ![Clamped & Installing screws](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/DoorMockup/9.jpg?raw=true)
+Use a 90 degree clamp, or two clamps and a spare piece of wood. 
 
 </details>
 
