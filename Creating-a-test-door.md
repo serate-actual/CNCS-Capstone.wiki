@@ -102,7 +102,7 @@ I test fit the latch into the hole, so I could mark out an area to chisel out fo
 
 Install doorknob and strikeplate
 
-  <details>
+<details>
 <summary>Images ( click to expand )</summary>
 
 ![Lock side](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/DoorMockup/finished1.jpg?raw=true)
