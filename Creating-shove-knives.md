@@ -3,8 +3,14 @@
 * Metal Paint knife
 
 # 2D Designs
-![](https://github.com/SirSertile/CNCS-Capstone/raw/main/img/DoorMockup/3dmockup.png)
-* [3D Mockup](https://github.com/SirSertile/CNCS-Capstone/tree/main/3D%20Files/Door%20Mockup)
+## Covert shove knife
+* This is designed to be concealed in a wallet or other small pocket as it fits the standard credit card size. 
+* I copied the design from the Sparrows Hallpass and made a template. 
+![Covert shove knife](https://github.com/SirSertile/CNCS-Capstone/blob/main/Design%20Files/Shove%20Knives/CreditCard.png?raw=true)'
+## Standard shove knife
+* This is designed to be the most functional shove knife. I freehanded the design with cutoff wheels and then transferred it to a transparent PNG
+![Standard shove knife](https://github.com/SirSertile/CNCS-Capstone/blob/main/Design%20Files/Shove%20Knives/StandardShoveKnife.png?raw=true)
+* [2D images](https://github.com/SirSertile/CNCS-Capstone/tree/main/Design%20Files/Shove%20Knives)
 # Assembly of the standard shove knives
 
 # Assembly of the covert shove knife
