@@ -15,6 +15,7 @@
 ![Standard shove knife](https://github.com/SirSertile/CNCS-Capstone/blob/main/Design%20Files/Shove%20Knives/StandardShoveKnife.png?raw=true)
 ## Design files
 * [2D images](https://github.com/SirSertile/CNCS-Capstone/tree/main/Design%20Files/Shove%20Knives)
+* To use these design files, drag them into a document at 100% size and print them out. Cut the stencil out, adhere it to your piece of metal with spray adhesive, and cut the metal to shape. 
 # Assembly of the standard shove knives
 
 # Assembly of the covert shove knife
