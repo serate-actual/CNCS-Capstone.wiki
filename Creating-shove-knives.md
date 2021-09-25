@@ -13,7 +13,7 @@
 * I freehanded the design with cutoff wheels and then transferred it to a transparent PNG.
 
 ![Standard shove knife](https://github.com/SirSertile/CNCS-Capstone/blob/main/Design%20Files/Shove%20Knives/StandardShoveKnife.png?raw=true)
-
+## Design files
 * [2D images](https://github.com/SirSertile/CNCS-Capstone/tree/main/Design%20Files/Shove%20Knives)
 # Assembly of the standard shove knives
 
