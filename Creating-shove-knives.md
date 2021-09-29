@@ -78,6 +78,7 @@ Using a scotchbrite 3M pad or scrubber sponge, add a smooth brushed metal finish
 Here is an image of the shove knives laid out next to each other.
 
 </details>
+
 # Assembly of the standard shove knives (freehand)
 You can draw your own template for a shove knife. I based my design off of [this design](https://www.thefirefightingdepot.com/products/fire-hooks-unlimited-shove-knife). However, other variants exist. Before you freehand, I would research common designs and consider your use case. 
 
