@@ -42,7 +42,27 @@ After removing the heads of the rivets with the cutoff wheels, I simply had to p
 If you can wedge a utility knife or flathead screw driver, it can help pry the aluminum reinforcement off. Once it's halfway off, you can start to wiggle the metal out of the channel. 
 
 </details>
+
 # Assembly of the covert shove knife (using a template)
+
+Prepare the metal for the template to be applied.
+<summary>Images ( click to expand )</summary>
+
+![](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/ShoveKnives/7.jpg?raw=true)
+Using a cutoff wheel, cut out the credit card shape you have drawn on the metal. Make sure to cut to the outside edge of the lines on this first pass, and then bring the metal more into shape with a sandpaper grinding wheel. Make sure the edges are relatively smooth. 
+</details>
+
+Print out, prepare, and affix the template to the metal.
+<summary>Images ( click to expand )</summary>
+
+![](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/ShoveKnives/11.jpg?raw=true)
+Print out the template and cut it out. 
+![](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/ShoveKnives/12.jpg?raw=true)
+Cut out the whitespace of the template. 
+![](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/ShoveKnives/13.jpg?raw=true)
+Using spray adhesive, coat the back of the template and affix it to the metal. 
+
+</details>
 
 # Assembly of the standard shove knives (freehand)
 You can draw your own template for a shove knife. I based my design off of [this design](https://www.thefirefightingdepot.com/products/fire-hooks-unlimited-shove-knife). However, other variants exist. Before you freehand, I would research common designs and consider your use case. 
