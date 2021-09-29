@@ -45,6 +45,8 @@ If you can wedge a utility knife or flathead screw driver, it can help pry the a
 
 # Assembly of the covert shove knife (using a template)
 
+The purpose of the covert shove knife is to allow a penetration tester to always have a covert shove knife in a wallet. Although it's not as capable or speedy as the full shove knife, it still allows you to breach doors. 
+
 Prepare the metal for the template to be applied.
 <details>
 <summary>Images ( click to expand )</summary>
