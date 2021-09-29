@@ -46,13 +46,16 @@ If you can wedge a utility knife or flathead screw driver, it can help pry the a
 # Assembly of the covert shove knife (using a template)
 
 Prepare the metal for the template to be applied.
+<details>
 <summary>Images ( click to expand )</summary>
 
 ![](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/ShoveKnives/7.jpg?raw=true)
-Using a cutoff wheel, cut out the credit card shape you have drawn on the metal. Make sure to cut to the outside edge of the lines on this first pass, and then bring the metal more into shape with a sandpaper grinding wheel. Make sure the edges are relatively smooth. 
+Using a cutoff wheel, cut out the credit card shape you have drawn on the metal. Make sure to cut to the outside edge of the lines on this first pass, and then bring the metal more into shape with a sandpaper grinding wheel. Make sure the edges are relatively smooth.
+
 </details>
 
 Print out, prepare, and affix the template to the metal.
+<details>
 <summary>Images ( click to expand )</summary>
 
 ![](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/ShoveKnives/11.jpg?raw=true)
@@ -60,10 +63,21 @@ Print out the template and cut it out.
 ![](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/ShoveKnives/12.jpg?raw=true)
 Cut out the whitespace of the template. 
 ![](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/ShoveKnives/13.jpg?raw=true)
-Using spray adhesive, coat the back of the template and affix it to the metal. 
+Using spray adhesive, coat the back of the template and affix it to the metal. This process works for any template you want to cut onto the metal. 
 
 </details>
+Cut the shove knife out & add finishing details.
+<details>
+<summary>Images ( click to expand )</summary>
 
+![](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/ShoveKnives/14.jpg?raw=true)
+The finish is generally scratched from contact with the tabletop, and also has adhesive residue. Remove the adhesive residue with acetone. 
+![](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/ShoveKnives/15.jpg?raw=true)
+Using a scotchbrite 3M pad or scrubber sponge, add a smooth brushed metal finish.
+![](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/ShoveKnives/finished2.jpg?raw=true)
+Here is an image of the shove knives laid out next to each other.
+
+</details>
 # Assembly of the standard shove knives (freehand)
 You can draw your own template for a shove knife. I based my design off of [this design](https://www.thefirefightingdepot.com/products/fire-hooks-unlimited-shove-knife). However, other variants exist. Before you freehand, I would research common designs and consider your use case. 
 
