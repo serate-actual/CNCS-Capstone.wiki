@@ -58,6 +58,7 @@ I went back for a 2nd pass with a sandpaper wheel to make sure the curved surfac
 ![](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/ShoveKnives/10.jpg?raw=true)
 I used a wire brush attachment to get a smoother finish on the sides of the knife, and ran it through a pull sharpener a few times to take the harsh edges off. You will be touching the edges on the handle, and the edges on the tip will be grinding against metal. You want these to be smooth! Additionally, you could plasti-dip the handles if you really wanted. 
 </details>
+
 # Transferring freehand patterns to a template
 To transfer the freehand pattern to a template image, I started by measuring the width of my shove knife. I then re-sized a canvas in an image editing tool to be the same width as the tool. I then placed the shove knife in a high-contrast environment (dark knife, light background or dark background, light knife) and took an image and brought it into my image editor. I distorted and rescaled the image so the shove knife took the whole frame and traced the edge of the shove knife with the lasso tool to get the shape. I then filled that area in with a dark color and filled the background in with transparency.
 
