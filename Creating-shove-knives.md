@@ -39,14 +39,27 @@ Remove the handle of the paint knife. I cut mine off with cutoff wheels to find 
 ![](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/ShoveKnives/5.jpg?raw=true)
 After removing the heads of the rivets with the cutoff wheels, I simply had to pry off the aluminum reinforcing the blade of the paint knife.
 ![](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/ShoveKnives/6.jpg?raw=true)
-
+If you can wedge a utility knife or flathead screw driver, it can help pry the aluminum reinforcement off. Once it's halfway off, you can start to wiggle the metal out of the channel. 
 
 </details>
+# Assembly of the covert shove knife (using a template)
 
-# Assembly of the standard shove knives
+# Assembly of the standard shove knives (freehand)
+You can draw your own template for a shove knife. I based my design off of [this design](https://www.thefirefightingdepot.com/products/fire-hooks-unlimited-shove-knife). However, other variants exist. Before you freehand, I would research common designs and consider your use case. 
 
+I started by taking the 2 cm strip we cut from the paint knife blade and sketched a design onto it. 
+<details>
+<summary>Images ( click to expand )</summary>
 
-# Assembly of the covert shove knife
+![](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/ShoveKnives/8.jpg?raw=true)
+The 2 cm strip is used for the standard shove knives. I cut out the main shape with cutoff wheels, focusing mainly on the shape and the contours.
+![](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/ShoveKnives/9.jpg?raw=true)
+I went back for a 2nd pass with a sandpaper wheel to make sure the curved surfaces were smooth. Smoothness is key, especially on the edges that will slide against the latch. 
+![](https://github.com/SirSertile/CNCS-Capstone/blob/main/img/ShoveKnives/10.jpg?raw=true)
+I used a wire brush attachment to get a smoother finish on the sides of the knife, and ran it through a pull sharpener a few times to take the harsh edges off. You will be touching the edges on the handle, and the edges on the tip will be grinding against metal. You want these to be smooth! Additionally, you could plasti-dip the handles if you really wanted. 
+</details>
+# Transferring freehand patterns to a template
+To transfer the freehand pattern to a template image, I started by measuring the width of my shove knife. I then re-sized a canvas in an image editing tool to be the same width as the tool. I then placed the shove knife in a high-contrast environment (dark knife, light background or dark background, light knife) and took an image and brought it into my image editor. I distorted and rescaled the image so the shove knife took the whole frame and traced the edge of the shove knife with the lasso tool to get the shape. I then filled that area in with a dark color and filled the background in with transparency.
 
 * Remove the paint finish with a scotchbrite kitchen scrubbing sponge or a brillo pad. 
 * Remove leftover spray adhesive with acetone
