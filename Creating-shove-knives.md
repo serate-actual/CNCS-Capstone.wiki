@@ -68,6 +68,7 @@ Cut out the whitespace of the template.
 Using spray adhesive, coat the back of the template and affix it to the metal. This process works for any template you want to cut onto the metal. 
 
 </details>
+
 Cut the shove knife out & add finishing details.
 <details>
 <summary>Images ( click to expand )</summary>
