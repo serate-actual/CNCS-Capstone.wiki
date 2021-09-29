@@ -1,7 +1,12 @@
 # Why make shove knives? 
 # Parts List
 * Metal Paint knife
-
+* Dremel
+* Wire wheel
+* Credit Card 
+* 3M Scotchbrite or brillo pad
+* Acetone
+* Spray adhesive
 # 2D Designs
 ## Covert shove knife
 * This is designed to be concealed in a wallet or other small pocket as it fits the standard credit card size. 
