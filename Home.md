@@ -10,5 +10,6 @@
 * [[Mindmap]]
 # Milestones
 * [[Milestone 1]]
+* [[Milestone 2]]
 # References
 * [[References]]
