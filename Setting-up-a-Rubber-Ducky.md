@@ -1,3 +1,5 @@
+# What hardware are we using?
+* This guide is for any Digispark/Digispark knockoff. As official Digisparks have stopped being produced, your best bet is to use a "knockoff." I purchased [these](https://www.amazon.com/dp/B08HCR1CKX) Digisparks, which are about $12 for 5. 
 # Install Arduino Studio 
 * Download Arduino Studio [here](https://www.arduino.cc/en/main/software)
 * Open Arduino Studio and go to File > Preferences
@@ -23,7 +25,7 @@
 * Navigate to where you downloaded the micronucleus files and open a command prompt
 * Plug in your USB and run this command
   - ```micronucleus --run micronucleus-1.11-upgrade.hex```
-* Your bootloader is now updated
+* Your bootloader is now updated and you should be ready to go! 
 # Testing Arduino Studio 
 
 # References
