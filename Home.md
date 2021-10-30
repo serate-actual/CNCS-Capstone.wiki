@@ -4,6 +4,7 @@
 * [[Creating a test door]]
 * [[Creating shove knives]]
 * [[Creating an under door tool]]
+* [[Setting up a Rubber Ducky]]
 # Project Design
 * [[Project Ideas]]
 * [[Potential Reference List]]
