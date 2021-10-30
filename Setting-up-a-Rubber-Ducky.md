@@ -28,14 +28,7 @@
 * Your bootloader is now updated and you should be ready to go! 
 # Testing Arduino Studio 
 * Download and open the [Functionality Test](https://github.com/SirSertile/CNCS-Capstone/tree/main/Design%20Files/Rubber%20Ducky/Functionalitytest) in Arduino Studio
-* Alternatively, copy and paste this into Arduino Studio in the setup() function
-```
-    DigiKeyboard.sendKeyStroke(KEY_R,MOD_GUI_LEFT);
-    DigiKeyboard.delay(500);
-    DigiKeyboard.println("notepad.exe");
-    DigiKeyboard.delay(500);
-    DigiKeyboard.sendKeyStroke(0,KEY_ENTER);
-```
+* Go to Sketch > Upload and it should upload onto your Digispark
 # References
 * [Setup of Arduino Studio](https://medium.com/hackernoon/low-cost-usb-rubber-ducky-pen-test-tool-for-3-using-digispark-and-duck2spark-5d59afc1910)
 * [Flashing Bootloader](https://www.iot-experiments.com/micronucleus-bootloader-upgrade/)
