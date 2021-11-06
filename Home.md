@@ -5,6 +5,7 @@
 * [[Creating shove knives]]
 * [[Creating an under door tool]]
 * [[Setting up a Rubber Ducky]]
+* [[Preparing an attack box to establish RCE with a Rubber Ducky]]
 # Project Design
 * [[Project Ideas]]
 * [[Potential Reference List]]
