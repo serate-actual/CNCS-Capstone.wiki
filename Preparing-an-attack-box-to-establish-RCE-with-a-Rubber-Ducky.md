@@ -1,3 +1,6 @@
+# DO THIS FIRST!
+* Set up a digispark [rubber ducky](https://github.com/SirSertile/CNCS-Capstone/wiki/Setting-up-a-Rubber-Ducky)
+* Flash this [arduino file](https://github.com/SirSertile/CNCS-Capstone/tree/main/Design%20Files/Rubber%20Ducky/PythonScript/duckyscript) to the digispark.
 # Installing Kali
 * Download the appropriate [Kali VM](https://www.kali.org/get-kali/#kali-virtual-machines).
 ## Setting up dependencies
