@@ -5,7 +5,8 @@ In the modern computing age, cybersecurity is very important, but an often negle
 # Problem Statement
 Physical penetration testing is a vital service, as physical attacks are responsible for 10% of all data breaches in 2019, being the 5th leading cause. Compared to the ease of installing tools in the cyber penetration testing sphere, physical penetration testing tools often require pricey purchases of equipment, which can raise the barrier to entering the field for new testers. What is lacking is currently is a centralized source for low-cost entry-level penetration testing tools, allowing new penetration testers to get an easier start. 
 # Purpose Statement
-The purpose of this project is to provide low-cost DIY solutions for entry-level penetration testers and develop simple attacks using these tools. The  
+The purpose of this project is to take my knowledge of cybersecurity and apply it to the physical security world. I will do this by providing low-cost DIY solutions for entry-level penetration testers. I want to fill a similar role to Kali Linux, compiling and freely releasing physical security tools. This would be equivalent to how Kali releases a compilation of tools and exploits packaged into their Kali Linux product. 
+This capstone will allow the researcher to understand the physical penetration industry's methods and attacks. Understanding the methodologies and tools used would allow me to be better prepared for my eventual career end-goals. 
 # Project Deliverables
 * [[Creating a test door]]
 * [[Creating shove knives]]
