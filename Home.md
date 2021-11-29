@@ -9,6 +9,7 @@ The purpose of this project is to take my knowledge of cybersecurity and apply i
 This capstone will allow the researcher to understand the physical penetration industry's methods and attacks. Understanding the methodologies and tools used would allow me to be better prepared for my eventual career end-goals. 
 # Background and History
 ## Physical Security 
+Physical security has always been a part of the human experience, but the first few leaps in physical security were made in the form of primitive locks. Like modern cybersecurity, physical security has been highly influenced by failures in security motivating improvements. One of the most basic forms of physical security is that  
 ### Government influences on building design
 Oklahoma city bombing
 https://www.ojp.gov/pdffiles1/Digitization/156412NCJRS.pdf 
