@@ -7,6 +7,21 @@ Physical penetration testing is a vital service, as physical attacks are respons
 # Purpose Statement
 The purpose of this project is to take my knowledge of cybersecurity and apply it to the physical security world. I will do this by providing low-cost DIY solutions for entry-level penetration testers. I want to fill a similar role to Kali Linux, compiling and freely releasing physical security tools. This would be equivalent to how Kali releases a compilation of tools and exploits packaged into their Kali Linux product. 
 This capstone will allow the researcher to understand the physical penetration industry's methods and attacks. Understanding the methodologies and tools used would allow me to be better prepared for my eventual career end-goals. 
+# Background and History
+## Physical Security 
+### Government influences on building design
+Oklahoma city bombing
+https://www.ojp.gov/pdffiles1/Digitization/156412NCJRS.pdf 
+### Fire as a factor
+https://www.safenetix.com/2020/08/04/historical-fires-that-shaped-building-codes/
+### Building code history 
+https://en.wikipedia.org/wiki/Building_code#History
+https://codes.iccsafe.org/content/IBC2021P1 
+## Penetration Testing
+### Lock innovation
+History of lockpicking
+## References
+* [A history of lock-picking](http://www.slate.com/blogs/the_eye/2015/04/15/a_history_of_lockpicking_from_99_percent_invisible_and_roman_mars.html)
 # Project Deliverables
 * [[Creating a test door]]
 * [[Creating shove knives]]
