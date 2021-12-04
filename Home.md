@@ -9,20 +9,21 @@ The purpose of this project is to take my knowledge of cybersecurity and apply i
 This capstone will allow the researcher to understand the physical penetration industry's methods and attacks. Understanding the methodologies and tools used would allow me to be better prepared for my eventual career end-goals. 
 # Background and History
 ## Physical Security 
-Physical security has always been a part of the human experience, but the first few leaps in physical security were made in the form of primitive locks. Like modern cybersecurity, physical security has been highly influenced by failures in security motivating improvements. One of the most basic forms of physical security is that  
+Physical security has always been a part of the human experience, but the first few leaps in physical security were made in the form of primitive locks. Like modern cybersecurity, physical security has been highly influenced by failures in security motivating improvements. One of the most basic forms of physical security is that of building design. 
 ### Government influences on building design
-Oklahoma city bombing
-https://www.ojp.gov/pdffiles1/Digitization/156412NCJRS.pdf 
+The government is often a target of physical attacks and often develops a lot of security standards in response to security incidents. One of the first few influential factors was the Oklahoma City Bombing. This led to the government running a vulnerability assessment of federal facilities. While not a penetration test, this proved a good first step in formulating a physical security-conscious society. 
 ### Fire as a factor
-https://www.safenetix.com/2020/08/04/historical-fires-that-shaped-building-codes/
-### Building code history 
-https://en.wikipedia.org/wiki/Building_code#History
-https://codes.iccsafe.org/content/IBC2021P1 
+Another influential factor in building design is the presence of building codes. These were often shaped by things like catastrophic building fires, such as the Triangle Shirtwaist Factory fire, which led buildings to require fire exits and doors that remain unlocked from the inside. Catastrophic specifically resulted in the creation of the NFPA, the National Fire Protection Association, which releases and influences building codes to protect from fire. 
+The International Building Code is a building code that influences many US state building codes and building codes abroad. This takes into account the Americans with Disabilities Act, ensuring that areas are accessible to handicapped citizens. The IBC also regulates other safety aspects of buildings, including adequate means of egress and door and window standards.
+While building codes are great for safety, they form predictable patterns in architecture that penetration testers can exploit. 
 ## Penetration Testing
 ### Lock innovation
-History of lockpicking
+One of the first instances of physical penetration testing was actually intimately linked to the history of lockpicking. The first few highly successful lock manufacturers would claim that their locks offered "perfect security," and offered prizes to any locksmith that could open them. While these were initially done to prove a point about the security of their locks, they eventually led to improvement in lock design by uncovering vulnerabilities.
 ## References
 * [A history of lock-picking](http://www.slate.com/blogs/the_eye/2015/04/15/a_history_of_lockpicking_from_99_percent_invisible_and_roman_mars.html)
+* [Vulnerability Assessment of Physical Facilities](https://www.ojp.gov/pdffiles1/Digitization/156412NCJRS.pdf)  
+* [Historical Fires that Shaped Building Codes](https://www.safenetix.com/2020/08/04/historical-fires-that-shaped-building-codes/)
+* [2021 International Building Code](https://codes.iccsafe.org/content/IBC2021P1)
 # Project Deliverables
 * [[Creating a test door]]
 * [[Creating shove knives]]
