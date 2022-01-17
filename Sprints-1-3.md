@@ -1,13 +1,30 @@
-# Sprint 1 Dependencies
+# Sprint 1
+## Deliverable Statement 
+* This deliverable will be setup for the pen test, mostly negotiating with the Leahy Center.
+* Additionally, I will also construct or order any additional tools needed for the pen test. 
+* If possible, I will complete the wi-fi hacking module with a raspi zero. 
+## Objectives
+* Negotiate with the Leahy Center to set up the terms for the pen test
+* Do light recon on the Leahy Center to determine additional tools
+* Obtain additional tools needed for the pen test
+## Sprint 1 Dependencies
 * Some cheap router with some kind of wpa2/wep authentication. Should be super cheap from a friend or from a thrift store. I'll be paying for this. 
-# Sprint 2 Dependencies
-* Additional parts for the pen test kit, depending upon the environment. Purchased from Mcmaster-Carr. I'll be paying for this
+
+***
+
+# Sprint 2
+## Sprint 2 Dependencies
+* Additional parts / uniform? for the pen test kit, depending upon the environment. Purchased from Mcmaster-Carr. I'll be paying for this
   - Hard hat?
   - Janitor garb? 
 * All the things I am waiting on the client for
   - Figuring out the target 
   - Date for pentest 
-# Sprint 3 Dependencies
+
+***
+
+# Sprint 3
+## Sprint 3 Dependencies
 * All the things I am waiting on the client for
   - RoE 
   - Pen test location
