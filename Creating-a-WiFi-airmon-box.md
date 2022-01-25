@@ -1,5 +1,6 @@
 # Install Kali to a raspi
 * Download the [Raspberry Pi imager](https://www.raspberrypi.com/software/)
+* Go to the Kali site and download the a [Kali ARM image](https://www.kali.org/get-kali/#kali-arm) for the appropriate Raspi hardware that you have. 
 # Set up a virtual python environment on the raspi
 * Install dependencies
 ```
