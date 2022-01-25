@@ -30,6 +30,7 @@ One of the first instances of physical penetration testing was actually intimate
 * [[Creating an under door tool]]
 * [[Setting up a Rubber Ducky]]
 * [[Preparing an attack box to establish RCE with a Rubber Ducky]]
+* [[Creating a WiFi airmon box]]
 # Project Design
 * [[Project Ideas]]
 * [[Potential Reference List]]
