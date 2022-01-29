@@ -10,7 +10,7 @@
 ## Sprint 1 Dependencies
 * Some cheap router with some kind of wpa2/wep authentication. Should be super cheap from a friend or from a thrift store. I'll be paying for this. 
 ## Reflections
-* [[Week 2 Reflection]]
+* [[Sprint 1 Week 2 Reflection]]
 ***
 
 # Sprint 2
