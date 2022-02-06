@@ -11,3 +11,5 @@ my control box.
  Apply more pressure on to my client to make my emails appear at the top of their inbox. 
 # Stuff for next Sprint
 * Continue working on the Raspi project - perhaps come up with a way for it to run by external button input or on a cron job? 
+
+This week was pretty inactive, as the client hasn't gotten back to me except to approve it. I have also been hard-stuck on the wifi project & am stuck spinning my wheels. 
