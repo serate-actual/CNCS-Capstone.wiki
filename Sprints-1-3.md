@@ -16,13 +16,19 @@
 ***
 
 # Sprint 2
-## Sprint 2 Dependencies
+## Deliverables
+* The deliverables here will be to compromise an electronic door lock
+## Dependencies
 * Additional parts / uniform? for the pen test kit, depending upon the environment. Purchased from Mcmaster-Carr. I'll be paying for this
   - Hard hat?
   - Janitor garb? 
-* All the things I am waiting on the client for
-  - Figuring out the target 
-  - Date for pentest 
+* Find a way to easily conceal a UDT
+* Modify the UDT for different doorknob types
+* Install a Electric doorknob & do some IOT attacks on it
+* Wait for Joe Eastman to figure things out with the client
+
+## Sprint 2 Dependencies
+
 
 ***
 
