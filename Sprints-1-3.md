@@ -20,7 +20,7 @@
 * RoE document approved by Leahy Center
 * Get out of Jail card approved and signed by Leahy Center
 * Create a strategy document
-## Dependencies
+## Objectives
 * Additional parts / uniform? for the pen test kit, depending upon the environment. Purchased from Mcmaster-Carr. I'll be paying for this
   - Hard hat?
   - Janitor garb? 
@@ -28,9 +28,8 @@
 * Leahy Center approval on
   - RoE document
   - Get out of Jail card
-
 ## Sprint 2 Dependencies
-
+* Continual Leahy Center approval of project 
 
 ***
 
