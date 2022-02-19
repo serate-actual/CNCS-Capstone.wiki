@@ -31,7 +31,7 @@
 ## Sprint 2 Dependencies
 * Continual Leahy Center approval of project 
 ## Reflections
-[[Sprint 2 Week 5 Reflection]]
+* [[Sprint 2 Week 5 Reflection]]
 ***
 
 # Sprint 3
