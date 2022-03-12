@@ -38,6 +38,12 @@
 ***
 
 # Sprint 3
+## Deliverables
+* Report 
+* Actual pen test
+## Objectives
+* Pen test the LCDI 
+* Document and write report 
 ## Sprint 3 Dependencies
 * All the things I am waiting on the client for
   - RoE 
