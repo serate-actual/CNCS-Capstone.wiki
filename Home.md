@@ -1,5 +1,6 @@
 # whoami 
 * [LinkedIn](https://www.linkedin.com/in/sudormrf)
+# Background info
 * [[Why Physical Pen Testing Matters]]
 # Project Deliverables
 * [[Creating a test door]]
