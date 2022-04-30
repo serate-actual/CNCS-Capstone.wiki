@@ -1,6 +1,7 @@
-TEST TEST TEST
+# BACKGROUND
 [[Why Physical Pen Testing Matters]]
-TOOLS
+
+# TOOLS
 [[Creating shove knives]]
 [[Creating an under door tool]]
 [[Setting up a Rubber Ducky]]
