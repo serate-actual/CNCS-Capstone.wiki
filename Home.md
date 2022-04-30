@@ -12,7 +12,7 @@
 * [[Project Ideas]]
 * [[Potential Reference List]]
 * [[Mindmap]]
-# Milestones
+# Milestones and Sprints
 * [[Milestone 1]]
 * [[Milestone 2]]
 * [[Sprints 1-3]]
