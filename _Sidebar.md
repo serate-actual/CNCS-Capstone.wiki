@@ -1,7 +1,7 @@
 # BACKGROUND
-[[Why Physical Pen Testing Matters]]
+* [[Why Physical Pen Testing Matters]]
 
 # TOOLS
-[[Creating shove knives]]
-[[Creating an under door tool]]
-[[Setting up a Rubber Ducky]]
+* [[Creating shove knives]]
+* [[Creating an under door tool]]
+* [[Setting up a Rubber Ducky]]
